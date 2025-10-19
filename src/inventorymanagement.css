@@ -1,0 +1,206 @@
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+body {
+  font-family: Arial, sans-serif;  
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  background-color: #F5F7FA;
+}
+span{
+    position: relative;
+    width: 68%;
+
+}
+#heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;             /* full width */
+  padding: 20px 40px;      /* less restrictive padding */
+  box-sizing: border-box;
+}
+
+#back {
+  height: 40px;
+  width: 74px;
+  background-color: #FFFFFF;
+  color: #E53935;
+  border: 1px solid #E53935;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#container {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;         /* makes it adapt on smaller screens */
+  gap: 40px;
+  /* padding: 20px 20px; */
+  box-sizing: border-box;
+  justify-content: space-evenly;
+}
+#green{
+    width: 241px;
+    height: 164px;
+    display: flex;
+    flex-direction: column;
+    background-color: #43A047E5;
+    color: black;
+    border-radius: 12px;
+    padding-right: 1%;
+    padding-top: 2%;
+}
+#yellow{
+    width: 241px;
+    height: 164px;
+    display: flex;
+    flex-direction: column;
+    background-color: #FBC02DF2;
+    color: black;
+    border-radius: 12px;
+    padding-right: 1%;
+    padding-top: 2%;
+}
+#red{
+    width: 241px;
+    height: 164px;
+    display: flex;
+    flex-direction: column;
+    background-color: #E53935;
+    color: black;
+    border-radius: 12px;
+    padding-right: 1%;
+    padding-top: 2%;
+}
+#dashbox{
+    height: 31px;
+    width: 33px;
+    background-color: #D9D9D9;
+}
+span{
+    display: flex;
+    flex-direction: row;
+    row-gap: 0;
+    padding-left: 7%;
+}
+#box{
+    background-color: #FFFFFF;
+    height: 171px;
+    width: 383px;
+    border-radius: 12px;
+    border: 1px solid #FFFFFF;
+    padding: 0%;
+    padding-left: 1%;
+    padding-bottom: 1%;
+}
+#box1{
+    height: 53px;
+    width: 355px;
+    background-color: #FBEEEE;
+    border: 1px solid #DC7D7D;
+    border-radius: 12px;
+    padding-top: 2%;
+    padding-left: 2%;
+    box-shadow: 0px 4px 6px -2px rgba(0, 0, 0, 0.3);
+}
+
+#input{
+    width: 80vw;
+    height: 38px;
+    border-radius: 12px;
+    border-width: 1px;
+    background-color: #FFFFFF;
+    background-image: url("https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-18.png");
+    background-repeat: no-repeat;
+    background-size: 7%;
+    color: #000000;
+    border: 1px solid #000000;
+    padding-left: 15px;
+}
+#input::placeholder {
+  color: #000000;
+  opacity: 1;
+}
+#label{
+      display: inline-block;
+      width: 102px;
+      height: 29px;
+      background-color: #FFFFFFCC;
+      background-image: url("https://static.vecteezy.com/system/resources/previews/006/827/566/original/down-arrow-icon-sign-symbol-logo-vector.jpg");
+      background-repeat: no-repeat;
+      background-position: 90%;
+      background-size: 16px;
+      padding-left: 0;
+      text-align: center;
+      color: #E53935;
+      font-size: 14px;
+      border: 1px solid #E53935;
+      color: #E53935;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+#buttons {
+  width: 96.5vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+#right{
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+}
+#left{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#table-container{
+    max-height: 50vh;
+    position: fixed;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+#table{
+    width: 90vw;
+    margin-top: 30px;
+    border-collapse: separate;
+    border-spacing: 0;
+    size: 14px;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid black;
+    color: #000000;
+    font-size: 12px;
+    text-align: center;
+}
+th{
+    border-bottom: 1px solid black;
+    padding: 20px;
+}
+td{
+    padding: 20px;
+}
+#rowo{
+    background-color: #f1f1f4;
+}
+#low{
+    color: goldenrod;
+}
+#verylow{
+    color: red;
+}
+#good{
+    color: green;
+}

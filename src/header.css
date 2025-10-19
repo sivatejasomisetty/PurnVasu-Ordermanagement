@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+}
+.header-container{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F5F7FA;
+    padding: 10px;
+    height: 100px;
+}
+.header-sub1{
+    display: flex;
+}
+
+.header-sub1-logo{
+    height: 35px;
+    width: 35px;
+    margin: 10px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+.header-sub3{
+    display: flex;
+    gap: 20px;
+    
+}
+.header-icon{
+    height: 50px;
+    width: 50px;
+}
+.header-sub2{
+    width: 200px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+image{
+    width: 100%;
+    height: 100%;
+}
